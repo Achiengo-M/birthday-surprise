@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little World For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div class="hearts-container" id="hearts"></div>
+
+    <!-- Opening Screen -->
+    <main class="welcome-screen">
+
+        <div class="heart-icon">❤️</div>
+
+        <p class="small-heading">A LITTLE SURPRISE MADE WITH LOVE ❤️</p>
+
+<h1>Happy Birthday, Muffin! ❤️</h1>
+
+<p class="welcome-message">
+    I wish I could be right beside you today, holding your hand and making you smile.
+    Until then, I made this little world just for you.
+
+    I love you so much, baby. You are everything to me,
+    and I hope this little surprise reminds you how special you are.
+    You deserve all the happiness in the world. ❤️
+</p>
+
+<button onclick="openSurprise()">Open Your Surprise 💗</button>
+
+<p class="footer-text">MADE WITH ALL MY LOVE, JUST FOR YOU</p>
+
+        <button onclick="openSurprise()">
+            Open Your Surprise ❤️
+        </button>
+
+        <p class="footer-text">Made with love, just for you.</p>
+
+    </main>
+
+    <!-- Birthday Greeting -->
+    <section class="birthday-section" id="birthday">
+
+        <div class="birthday-card">
+
+            <div class="heart-icon">💗</div>
+
+            <p class="small-heading">TODAY IS YOUR SPECIAL DAY</p>
+
+            <h1>Happy Birthday, My Love!</h1>
+
+            <p class="birthday-message">
+                If I could give you one thing in this world,
+                it would be the ability to see yourself through my eyes.
+                Then you would understand just how special and beautiful you are.
+            </p>
+
+            <p class="birthday-wish">
+                May your new chapter be filled with happiness,
+                laughter, beautiful memories and endless love.
+            </p>
+
+            <button onclick="showGallery()">
+                Explore Our Memories 📸
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Memories Gallery -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="gallery-heading">
+
+            <p class="small-heading">LITTLE MOMENTS, BIG MEMORIES</p>
+
+            <h1>Beautiful You ❤️</h1>
+
+            <p>Some moments deserve to be remembered forever.</p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="photo-card">
+                <img src="images/pic1.jpeg" alt="My beautiful girl" onclick="enlargePhoto(this)">
+                <p>Your beautiful smile ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/pic2.jpeg" alt="My favourite person" onclick="enlargePhoto(this)">
+                <p>Simply unforgettable 💕</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/pic3.jpeg" alt="A special memory" onclick="enlargePhoto(this)">
+                <p>My favourite kind of beautiful 🌹</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/pic4.jpeg" alt="My sweetheart" onclick="enlargePhoto(this)">
+                <p>Forever beautiful ❤️</p>
+            </div>
+
+        </div>
+
+        <button onclick="showLetter()">
+            One More Thing For You 💌
+        </button>
+
+    </section>
+
+    <!-- Image Enlargement -->
+   <div class="image-modal" id="imageModal" onclick="closePhoto()">
+
+    <span class="close-button">&times;</span>
+
+    <img id="enlargedImage" src="" alt="Enlarged memory">
+
+</div>
+
+    <!-- Love Letter -->
+    <section class="letter-section" id="letter">
+
+        <p class="small-heading">JUST A LITTLE SOMETHING FROM MY HEART</p>
+
+        <h1>A Letter For You 💌</h1>
+
+        <div class="envelope" id="envelope" onclick="openLetter()">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper" id="letterPaper">
+
+                <h2>My Beautiful Girl,</h2>
+
+                <p>
+                    Happy Birthday, my love. ❤️
+
+                    <br><br>
+
+                    I wish I could be right there beside you today,
+                    celebrating you, making you smile and reminding
+                    you how special you are to me.
+
+                    <br><br>
+
+                    Even though distance separates us, I hope you
+                    always feel the love I have for you.
+
+                    <br><br>
+
+                    Thank you for being you. I hope this new year
+                    brings you beautiful opportunities, endless
+                    happiness and everything your heart wishes for.
+
+                    <br><br>
+
+                    Never forget how amazing you are.
+
+                    <br><br>
+
+                    With all my love,
+                </p>
+
+                <h2>Yours Always ❤️</h2>
+
+            </div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-heart">❤️</div>
+
+        </div>
+
+        <p class="envelope-instruction" id="envelopeInstruction">
+            Tap the envelope to open your letter ❤️
+        </p>
+
+        <p class="final-message">
+            Happy Birthday, Beautiful. I love you! ❤️
+        </p>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
